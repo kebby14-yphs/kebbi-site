@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.40",
+    "date": "2026-12-05",
+    "author": "Claude",
+    "title": "資安加強：外部腳本改放本站並加完整性檢查，準備搬到 Vercel",
+    "changes": [
+      "marked 和 DOMPurify 兩個程式庫改從本站 vendor/ 資料夾載入，不再依賴 cdnjs，並加上 SRI 完整性檢查（檔案被竄改就不會執行）",
+      "新增 vercel.json：在 Vercel 上自動加上基本安全標頭（防止被嵌入別人網頁、禁止亂猜檔案類型等）",
+      "GitHub Pages 照常運作，不受影響"
+    ]
+  },
+  {
     "version": "1.39",
     "date": "2026-11-20",
     "author": "Claude",
