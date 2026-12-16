@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-19",
-  "intro": "接待日本朋友時用的資料：機智卑南開場動畫的日文版影片，以及每一頁的中文／日文旁白對照。",
+  "updated": "2026-12-16",
+  "intro": "接待日本朋友時用的資料：機智卑南開場動畫的日文版影片與每一頁的中文／日文旁白對照，以及 12/10 接待用的英文版凱比（阿拜英文影片、單字海報、語言介紹英文圖片）。",
   "video": {
     "title": "機智卑南開場動畫：日文字幕＋日文配音（原圖版）",
     "src": "docs/2026-11-19-opening-animation-ja.mp4",
@@ -55,6 +55,36 @@
       "short": "さあ、ケビーと一緒にプユマ語に挑戦しよう！" }
   ],
   "files": [
+    {
+      "name": "12/10 阿拜介紹影片（英文字幕＋英文配音，凱比文化介紹播放用）",
+      "url": "docs/japan-1210/avay-en.mp4",
+      "tool": "影片",
+      "kb": 1224
+    },
+    {
+      "name": "12/10 阿拜介紹影片（中文預演版，組員練習用）",
+      "url": "docs/japan-1210/avay-zh-rehearsal.mp4",
+      "tool": "影片",
+      "kb": 1412
+    },
+    {
+      "name": "卑南語×英文×日文 單字海報（A3，A4 也可印）",
+      "url": "docs/japan-1210/puyuma-english-japanese-poster-a3.pdf",
+      "tool": "PDF",
+      "kb": 228
+    },
+    {
+      "name": "卑南語×英文 單字海報（A3）",
+      "url": "docs/japan-1210/puyuma-english-poster-a3.pdf",
+      "tool": "PDF",
+      "kb": 160
+    },
+    {
+      "name": "語言介紹英文圖片 5 張（列印用）",
+      "url": "docs/japan-1210/language-intro-english-images.pdf",
+      "tool": "PDF",
+      "kb": 912
+    },
     { "name": "開場動畫日文版影片（原圖版，最新版）", "url": "docs/2026-11-19-opening-animation-ja.mp4", "tool": "影片", "kb": 3420 },
     { "name": "旁白對照表（Word，可列印）", "url": "docs/opening-ja/opening-ja-narration-table.docx", "tool": "Word", "kb": 4196 },
     { "name": "日文台詞（純文字）", "url": "docs/opening-ja/opening-ja-lines.txt", "tool": "文字", "kb": 2 },
@@ -63,6 +93,7 @@
   "todo": [
     "日文配音還沒有人聽過確認：請組員或老師聽一次，記下唸不好的段落",
     "日文翻譯是 AI 做的：正式使用前請懂日文的老師校對",
-    "「機智卑南」在日文沒有固定讀音，AI 配音可能唸得不自然，現場介紹時可以直接用中文唸"
+    "「機智卑南」在日文沒有固定讀音，AI 配音可能唸得不自然，現場介紹時可以直接用中文唸",
+    "英文版凱比的英文是 AI 翻譯，原定 12/9 由負責的組員確認；確認結果還沒記錄"
   ]
 }
