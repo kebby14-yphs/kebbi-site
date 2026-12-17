@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.46",
+    "date": "2026-12-17",
+    "author": "Claude",
+    "title": "發音比對對照組：Teachable Machine vs 凱比",
+    "changes": [
+      "新增分析筆記：Google Teachable Machine 和凱比發音比對都只用官方發音，用同一批 61 段凱比實錄比較認詞",
+      "結果：第 1 名凱比 80%、Teachable Machine 57%、亂猜 9%；平均名次 1.5、2.8、6.0",
+      "本機 AI 進度紀錄加一筆；學生錄音與模型檔不公開"
+    ]
+  },
+  {
     "version": "1.45",
     "date": "2026-12-17",
     "author": "Claude",
